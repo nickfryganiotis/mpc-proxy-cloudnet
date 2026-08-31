@@ -1,0 +1,14 @@
+n-binary == 2:
+total_runtime > 10 seconds
+total_objective = 97%
+n-binary == 1:
+total_runtime < 10 seconds
+total_objective = 95%
+
+L == 3, d d == 0.8
+total_runtime < 10 seconds
+total_objective = 88%
+
+check if the error happens when d < 1.0
+find the reason of the error
+decrease the coefficient of reconfiguration
